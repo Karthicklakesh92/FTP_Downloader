@@ -1,0 +1,9 @@
+C:\Users\IT KARTHICK\Downloads\FtpUpdate-master\FtpUpdate-master\bin\Debug\FTP_Downloader.exe.config
+C:\Users\IT KARTHICK\Downloads\FtpUpdate-master\FtpUpdate-master\bin\Debug\FTP_Downloader.ini
+C:\Users\IT KARTHICK\Downloads\FtpUpdate-master\FtpUpdate-master\bin\Debug\FTP_Downloader.exe
+C:\Users\IT KARTHICK\Downloads\FtpUpdate-master\FtpUpdate-master\bin\Debug\FTP_Downloader.pdb
+C:\Users\IT KARTHICK\Downloads\FtpUpdate-master\FtpUpdate-master\obj\Debug\FTP_Downloader.frmMain.resources
+C:\Users\IT KARTHICK\Downloads\FtpUpdate-master\FtpUpdate-master\obj\Debug\FTP_Downloader.Properties.Resources.resources
+C:\Users\IT KARTHICK\Downloads\FtpUpdate-master\FtpUpdate-master\obj\Debug\FTP_Downloader.csproj.GenerateResource.Cache
+C:\Users\IT KARTHICK\Downloads\FtpUpdate-master\FtpUpdate-master\obj\Debug\FTP_Downloader.exe
+C:\Users\IT KARTHICK\Downloads\FtpUpdate-master\FtpUpdate-master\obj\Debug\FTP_Downloader.pdb
